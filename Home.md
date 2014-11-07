@@ -12,7 +12,7 @@ Here are a few instructions to get you started:
 1. To use the turtle to draw a line use the following:
 bob.forward(100) # Tell Bob to move forward 100 units
 
-2. To turn the turtle 90 degrees to the left use the following:
+2.To turn the turtle 90 degrees to the left use the following:
 bob.left(90) # Tell Bob to turn by 90 degrees
 
 3. 2. To turn the turtle 90 degrees to the right use the following:
