@@ -23,5 +23,5 @@ bob.right(90)
 bob.shape('turtle') 
 
 5. To change the colour of the turtle use the following:
-bob. color('violet')
+bob.color('violet')
 
